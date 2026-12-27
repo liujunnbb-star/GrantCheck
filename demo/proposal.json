@@ -1,0 +1,41 @@
+{
+  "currency": "万元",
+  "max_words": 500,
+  "min_section_words": 20,
+  "duration_months": 36,
+  "max_months_per_year": 12,
+  "required_sections": [
+    ["立项依据", "Background"],
+    ["研究内容", "Research Plan"],
+    ["研究方案", "Methodology"],
+    ["创新点", "Innovation"],
+    ["经费预算", "Budget"]
+  ],
+  "total_budget": 30.0,
+  "category_caps": {
+    "equipment": 0.30,
+    "labor": 0.35
+  },
+  "budget_items": [
+    {"name": "边缘传感器测试平台", "category": "equipment", "amount": 11.5},
+    {"name": "研究生劳务费", "category": "labor", "amount": 9.0},
+    {"name": "测试与加工费", "category": "testing", "amount": 5.0},
+    {"name": "会议与差旅费", "category": "travel", "amount": 3.0}
+  ],
+  "team": [
+    {"name": "张敏（合成PI）", "months_per_year": 8},
+    {"name": "李明（合成成员）", "months_per_year": 14}
+  ],
+  "objectives": [
+    {"id": "O1", "title": "节点能耗与链路联合建模"},
+    {"id": "O2", "title": "自适应唤醒与路由算法"},
+    {"id": "O3", "title": "测试平台验证与开源工具"}
+  ],
+  "milestones": [
+    {"id": "M1", "start_month": 1, "end_month": 12, "objectives": ["O1"]},
+    {"id": "M2", "start_month": 13, "end_month": 42, "objectives": ["O2", "O9"]}
+  ],
+  "deliverables": [
+    {"id": "D1", "objectives": ["O1", "O2"]}
+  ]
+}

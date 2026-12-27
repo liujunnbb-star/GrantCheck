@@ -1,0 +1,144 @@
+{
+  "summary": {
+    "proposal": "proposal.md",
+    "sections_found": 5,
+    "required_sections_matched": 4,
+    "required_sections_total": 5,
+    "word_units": 299,
+    "currency": "万元",
+    "declared_budget": 30.0,
+    "computed_budget": 28.5,
+    "objectives": 3,
+    "errors": 6,
+    "warnings": 4,
+    "infos": 0
+  },
+  "budget": [
+    {
+      "name": "边缘传感器测试平台",
+      "category": "equipment",
+      "amount": 11.5
+    },
+    {
+      "name": "研究生劳务费",
+      "category": "labor",
+      "amount": 9.0
+    },
+    {
+      "name": "测试与加工费",
+      "category": "testing",
+      "amount": 5.0
+    },
+    {
+      "name": "会议与差旅费",
+      "category": "travel",
+      "amount": 3.0
+    }
+  ],
+  "category_totals": {
+    "equipment": 11.5,
+    "labor": 9.0,
+    "testing": 5.0,
+    "travel": 3.0
+  },
+  "trace": [
+    {
+      "id": "O1",
+      "title": "节点能耗与链路联合建模",
+      "milestones": [
+        "M1"
+      ],
+      "deliverables": [
+        "D1"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "自适应唤醒与路由算法",
+      "milestones": [
+        "M2"
+      ],
+      "deliverables": [
+        "D1"
+      ]
+    },
+    {
+      "id": "O3",
+      "title": "测试平台验证与开源工具",
+      "milestones": [],
+      "deliverables": []
+    }
+  ],
+  "issues": [
+    {
+      "severity": "ERROR",
+      "code": "BUDGET_SUM_MISMATCH",
+      "location": "budget",
+      "message": "budget items sum to 28.50, but declared total_budget is 30.00",
+      "hint": "Reconcile individual line items with the declared total."
+    },
+    {
+      "severity": "ERROR",
+      "code": "BUDGET_CAP_EXCEEDED",
+      "location": "budget:equipment",
+      "message": "category 'equipment' is 38.3% (11.50/30.00), exceeding cap 30.0%",
+      "hint": "Reduce spending in this category or verify funding agency cap rules."
+    },
+    {
+      "severity": "ERROR",
+      "code": "UNKNOWN_OBJECTIVE_REF",
+      "location": "milestone:M2",
+      "message": "milestone 'M2' references unknown objective 'O9'",
+      "hint": "Align milestone objective IDs with the objectives list."
+    },
+    {
+      "severity": "ERROR",
+      "code": "UNCOVERED_OBJECTIVE",
+      "location": "objective:O3",
+      "message": "objective 'O3' (测试平台验证与开源工具) has no linked milestone or deliverable",
+      "hint": "Link at least one milestone or concrete deliverable to every objective."
+    },
+    {
+      "severity": "ERROR",
+      "code": "MISSING_SECTION",
+      "location": "proposal.md",
+      "message": "required section missing: 创新点",
+      "hint": "Add the required section heading matching the call/template."
+    },
+    {
+      "severity": "ERROR",
+      "code": "PERSON_MONTHS_EXCEEDED",
+      "location": "team:李明（合成成员）",
+      "message": "member '李明（合成成员）' has 14 months/year (allowed 0..12)",
+      "hint": "Keep annual person-months within the agency cap (typically <= 12)."
+    },
+    {
+      "severity": "WARN",
+      "code": "MILESTONE_RANGE_INVALID",
+      "location": "milestone:M2",
+      "message": "milestone 'M2' spans M13..M42 outside valid duration 1..36.0",
+      "hint": "Adjust milestone months so start <= end within project duration."
+    },
+    {
+      "severity": "WARN",
+      "code": "PLACEHOLDER_TEXT",
+      "location": "proposal.md:10",
+      "message": "draft placeholder marker found: '待补充'",
+      "hint": "Replace unfinished placeholders before submission."
+    },
+    {
+      "severity": "WARN",
+      "code": "BUDGET_TEXT_MISMATCH",
+      "location": "proposal.md:13",
+      "message": "prose states budget 32.00, but budget table total is 30.00",
+      "hint": "Sync the budget number in prose with the final budget table."
+    },
+    {
+      "severity": "WARN",
+      "code": "SECTION_TOO_SHORT",
+      "location": "proposal.md:9",
+      "message": "section '3. 研究方案与可行性' has only 19 units (min 20)",
+      "hint": "Expand this section with concrete methodology, data, or justification."
+    }
+  ]
+}

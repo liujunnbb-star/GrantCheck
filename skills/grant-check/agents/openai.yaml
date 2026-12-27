@@ -1,0 +1,4 @@
+interface:
+  display_name: "GrantCheck"
+  short_description: "Audit grant proposals for structure, budget math, caps, and milestone coverage"
+  default_prompt: "Use $grant-check to audit this proposal and budget specification for missing sections, budget mismatches, effort caps, and uncovered objectives."
